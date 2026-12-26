@@ -1,0 +1,20 @@
+{
+  "name": "litests",
+  "package": "litests",
+  "version": "1.0.0",
+  "title": "مكتبة litests للغة APL",
+  "description": "مكتبة litests للغة APL. كلمات عربية للغة APL تلف حزمة litests.",
+  "entry": "litests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "litests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "litests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-litests"
+}
