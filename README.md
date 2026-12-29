@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة litests للغة APL
 
 مكتبة litests للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litests`.
